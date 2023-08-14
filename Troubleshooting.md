@@ -1,3 +1,5 @@
+## Common troubleshooting steps
+
 Timeout waiting for window to load
 Try to run the installer again as it might have timed out downloading the necessary dependencies
 
