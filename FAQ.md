@@ -1,4 +1,4 @@
-Frequently asked questions
+## Frequently asked questions
 
 1. Why is the Jagex Launcher not officially supported in Linux?<br>
 Jagex haven't given an answer to this, but i assume it is because the Linux community is very small, so they are not prioritizing it at the moment.
