@@ -1,0 +1,1 @@
+Please join our [Discord](https://discord.gg/aX7GT2Mkdu) if you notice anything wrong or would like to discuss an addition to the wiki.
