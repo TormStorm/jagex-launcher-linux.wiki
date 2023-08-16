@@ -2,7 +2,7 @@
 Try to run the installer again as it might have timed out downloading the necessary dependencies<br>
 
 ### Exit with return code 256 during installation<br>
-Delete the folder inside `$HOME.var/app/net.lutris.Lutris/data/lutris/runners/wine` and restart the installation<br>
+Delete the folder inside `$HOME/.var/app/net.lutris.Lutris/data/lutris/runners/wine` and restart the installation<br>
 
 ### The Jagex Launcher opens, but the screen is black<br>
 Simply resize the window<br>
