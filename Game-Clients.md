@@ -1,8 +1,11 @@
+After installing the Jagex Launcher you can install the following clients:
+
 ### RuneScape
 
-The Flatpak client can be launched after installing it from FlatHub<br>
+`flatpak install flathub com.jagex.RuneScape`
 
 ### Old School RuneScape
 
-The New Official client can be launched after installing it from the dropdown menu<br>
-The RuneLite client is automatically installed and can be launched by selecting it from the dropdown menu<br>
+The New Official client can be installed from the Jagex Launcher<br>
+RuneLite: `flatpak install flathub net.runelite.RuneLite`<br>
+HDOS: `flatpak install flathub dev.hdos.HDOS`<br>
