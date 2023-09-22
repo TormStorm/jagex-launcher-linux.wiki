@@ -27,4 +27,4 @@ Disable "Enable Feral GameMode"
 
 ### Not using Flatpak
 It is recommended to use flatpak to avoid dependency issues<br>
-You can try to get it working by installing wine staging and wine dependencies but your your success will vary
+You can try to get it working by installing [wine staging](https://wiki.winehq.org/Download) and [wine dependencies](https://github.com/lutris/docs/blob/master/WineDependencies.md) but the results will vary
