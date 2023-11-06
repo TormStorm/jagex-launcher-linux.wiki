@@ -1,5 +1,5 @@
 ![](https://runescape.wiki/images/thumb/Jagex_Launcher_icon.png/128px-Jagex_Launcher_icon.png)
-## Welcome to the [jagex-launcher-linux](https://github.com/TormStorm/jagex-launcher-linux) wiki!
+## Welcome to the [Jagex Launcher Linux](https://github.com/TormStorm/jagex-launcher-linux) wiki!
 
 This wiki is used to answer commonly-asked questions about the project. See the sidebar on the right side for specific pages.
 
