@@ -19,5 +19,5 @@ Right click Jagex Launcher -> Configure -> System Options<br>
 Disable "Enable Feral GameMode"
 
 ### Not using Flatpak
-We strongly recommended using the Lutris flatpak to avoid dependency issues<br>
-You can try to get it working by installing [wine staging](https://wiki.winehq.org/Download), [wine dependencies](https://github.com/lutris/docs/blob/master/WineDependencies.md) and  [Python 3](https://www.python.org) but your results may vary
+We recommend using the Lutris Flatpak to avoid dependency issues. If you don't use Flatpak you will need to install [wine staging](https://wiki.winehq.org/Download) and [wine dependencies](https://github.com/lutris/docs/blob/master/WineDependencies.md)<br>
+You may also need to disable `prefer system libraries` in Lutris depending on your Java version
