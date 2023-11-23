@@ -1,5 +1,5 @@
 Install BoilR from the discover store<br>
-Select Import Games and make sure the Jagex Launcher is checked under Lutris<br>
+Select Import Games and make sure the Jagex Launcher is checked<br>
 Click the import games button on the bottom left and restart steam<br>
 Rename the Steam entry to RuneScape if playing RuneScape or OSRS if playing Old School RuneScape<br>
 Press the steam button, controller settings, browse community layouts and select a controller layout<br>
