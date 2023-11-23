@@ -2,6 +2,9 @@
 
 [Home](https://github.com/TormStorm/jagex-launcher-linux/wiki)
 
+[Steam Deck](https://github.com/TormStorm/jagex-launcher-linux/wiki/Steam-deck)
+
+
 [Lutris installation](https://github.com/TormStorm/jagex-launcher-linux/wiki/Lutris-installation)
 
 [Manual installation](https://github.com/TormStorm/jagex-launcher-linux/wiki/Manual-installation)
