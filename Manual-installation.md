@@ -6,9 +6,6 @@ It is recommended to install the Jagex Launcher with Lutris for the best results
 
 ## Jagex Launcher
 
-> [!WARNING]  
-> I am not affiliated with Jagex and is not responsible for the maintenance and safety of content produced and hosted by third parties. Any use of third-party sites is at your own risk
-
 ### Requirements
 
 * [Wine](https://www.gloriouseggroll.tv/how-to-get-out-of-wine-dependency-hell)
@@ -76,3 +73,6 @@ If you are using RuneLite on the Steam Deck you can import a properties file to 
 1. Launch RuneLite, open the configuration menu and select the profiles tab<br>
 2. Click `import profile` navigate to `$HOME/Games/jagex-launcher` and open `steamdeck-settings.properties`
 3. Double-click the imported profile to select it
+
+> [!WARNING]
+> I am not affiliated with Jagex and is not responsible for the maintenance and safety of content produced and hosted by third parties. Any use of third-party sites is at your own risk
