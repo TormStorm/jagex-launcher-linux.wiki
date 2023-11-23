@@ -2,9 +2,12 @@
 
 # Jagex Launcher Linux
 
-It is recommended to install the Jagex Launcher with Lutris for the best results
+This is an alternative installation method that is not supported. It is recommended to use main GitHub page for the best results<br>
 
 ## Jagex Launcher
+
+> [!IMPORTANT]  
+> You will need to have a Jagex Account in order to access the Jagex Launcher
 
 ### Requirements
 
