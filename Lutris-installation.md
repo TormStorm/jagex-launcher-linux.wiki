@@ -1,7 +1,7 @@
 ![](https://runescape.wiki/images/thumb/Jagex_Launcher_icon.png/128px-Jagex_Launcher_icon.png)
 # Jagex Launcher Linux [![GitHub all releases](https://img.shields.io/github/downloads/TormStorm/jagex-launcher-linux/total)](https://github.com/TormStorm/jagex-launcher-linux/releases)
 
-This repository contains instruction on how to install the Jagex Launcher in Linux to play RuneScape and Old School RuneScape<br>
+This is an alternative installation method that is not supported. It is recommended to use main GitHub page for the best results<br>
 
 ## Jagex Launcher
 
@@ -39,10 +39,6 @@ If you are using RuneLite on the Steam Deck you can import a properties file to 
 1. Launch RuneLite, open the configuration menu and select the profiles tab<br>
 2. Click `import profile` navigate to `$HOME/Games/jagex-launcher` and open `steamdeck-settings.properties`
 3. Double-click the imported profile to select it
-
-### Additional information
-
-For more information and troubleshooting visit the [Jagex Launcher Linux Wiki](https://github.com/TormStorm/jagex-launcher-linux/wiki)<br>
 
 > [!WARNING]  
 > I am not affiliated with Jagex and is not responsible for the maintenance and safety of content produced and hosted by third parties. Any use of third-party sites is at your own risk
