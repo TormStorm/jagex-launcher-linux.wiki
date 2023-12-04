@@ -2,9 +2,7 @@
 
 [Home](https://github.com/TormStorm/jagex-launcher-linux/wiki)
 
-[Lutris installation](https://github.com/TormStorm/jagex-launcher-linux/wiki/Lutris-installation)
-
-[Manual installation](https://github.com/TormStorm/jagex-launcher-linux/wiki/Manual-installation)
+[Old installation methods](https://github.com/TormStorm/jagex-launcher-linux/wiki/old-installation-methods)
 
 [FAQ](https://github.com/TormStorm/jagex-launcher-linux/wiki/FAQ)
 
