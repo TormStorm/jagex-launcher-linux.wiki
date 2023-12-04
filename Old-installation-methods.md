@@ -43,7 +43,7 @@ Double-click the imported profile to select it
 * Python3
 * Pip
 
-## Jagex Launcher
+### Jagex Launcher
 
 Get the requirements from the links above and extract the compressed file<br>
 install python3 and pip on your system
@@ -81,7 +81,7 @@ Windows Registry Editor Version 5.00
 Open Windows Registry Editor with the following command: `winetricks regedit`<br>
 Select registry, Import Registry File.. and import the file you created<br>
 
-## Steam Deck
+### Steam Deck
 
 Switch to desktop mode by pressing steam, power, switch to desktop and then follow the instructions to install the Jagex Launcher above except you install wine from the discover store. Once the installation has completed do the following steps:<br>
 
