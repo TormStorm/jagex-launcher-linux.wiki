@@ -1,1 +1,1 @@
-Please join my [Discord](https://discord.gg/aX7GT2Mkdu) if you notice anything wrong or would like to discuss an addition to the wiki.
+If you have any questions feel free to join my [Discord server](https://discord.gg/aX7GT2Mkdu)
