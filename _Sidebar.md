@@ -6,4 +6,4 @@
 
 [FAQ](https://github.com/TormStorm/jagex-launcher-linux/wiki/FAQ)
 
-[Troubleshooting](https://github.com/TormStorm/jagex-launcher-linux/wiki/Troubleshooting)
+[Troubleshooting](https://github.com/TormStorm/jagex-launcher-linux/wiki/Old-installation-Troubleshooting)
